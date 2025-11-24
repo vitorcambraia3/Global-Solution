@@ -1,0 +1,20 @@
+{
+  "node": {
+    "406ebc25c02ff265bed338e02fdf47f12362765ec3": {
+      "workers": {
+        "app/dashboard/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/generate-suggested-matches.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "generateSuggestedMatches",
+          "filename": "src/ai/flows/generate-suggested-matches.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/page": "action-browser"
+      },
+      "exportedName": "generateSuggestedMatches",
+      "filename": "src/ai/flows/generate-suggested-matches.ts"
+    }
+  },
+  "edge": {}
+}
